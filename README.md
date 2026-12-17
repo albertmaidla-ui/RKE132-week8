@@ -1,33 +1,34 @@
-# RKE132 – week 8: Superkangelaste lahing
+# RKE132 – 8. nädal: Superkangelaste lahing
 
-A text game where a random superhero and a random villain fight.
-Each gets a random weapon; the hit power is the name length plus a random
-number from 0 to the weapon name length. The bigger hit wins.
+Tekstipõhine mäng, kus juhuslik superkangelane ja juhuslik kurikael astuvad
+omavahel lahingusse. Mõlemale valitakse juhuslik relv. Löögijõud on tegelase
+nime pikkus pluss juhuslik arv nullist relva nime pikkuseni. Suurema löögijõuga
+tegelane võidab, võrdse korral on viik.
 
-## What it practises
+## Mida harjutatakse
 
-- own functions with `def`, arguments, `return` and docstrings
-- splitting code into modules (`from utils import clean_my_list`)
-- reading a text file with `open()` (mode `"r"`, `encoding="utf-8"`)
-- a relative file path (`data\heroes.txt`)
-- cleaning lines with `.strip()`
-- picking a random item with `random.choice()` and a number with `random.randint()`
+- oma funktsioonid `def`, argumendid, `return` ja docstringid
+- koodi jagamine mitmesse faili (`from utils import clean_my_list`)
+- tekstifaili lugemine `open()` abil (režiim `"r"`, `encoding="utf-8"`)
+- suhteline failitee (`data\heroes.txt`)
+- tühikute ja reavahetuste eemaldamine `.strip()` abil
+- juhusliku elemendi valimine `random.choice()` ja juhusliku arvu `random.randint()` abil
 
-## Files
+## Failid
 
 ```text
-main.py            the game: picks fighters, compares hits, prints the winner
-read_from_file.py  read_data(): reads a file and returns one random line
-utils.py           clean_my_list(): strips spaces and line breaks
-fight.py           calculate_hit(): hit power from name and weapon length
-data/heroes.txt    one hero per line
-data/villains.txt  one villain per line
-data/weapons.txt   one weapon per line
+main.py            mäng: valib tegelased ja relvad, võrdleb lööke, kuvab võitja
+read_from_file.py  read_data(): loeb faili ja tagastab ühe juhusliku rea
+utils.py           clean_my_list(): eemaldab tühikud ja reavahetused
+fight.py           calculate_hit(): arvutab löögijõu nime ja relva pikkuse järgi
+data/heroes.txt    üks kangelane real
+data/villains.txt  üks kurikael real
+data/weapons.txt   üks relv real
 ```
 
-## How to run
+## Käivitamine
 
-Run it from this folder, so the relative path `data/...` works:
+Käivita selles kaustas, et suhteline tee `data\...` töötaks:
 
 ```text
 python main.py
